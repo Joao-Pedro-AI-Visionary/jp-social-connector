@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Authorization - JP Social Connector</title><link rel="stylesheet" href="/jp-social-connector/style.css"></head><body>
+<h1>Authorization received</h1><p id="m">Returning to the JP Social Connector desktop tool…</p>
+<script>
+const q = location.search;
+if (q.includes("code=") || q.includes("error=")) { location.replace("http://localhost:8765/callback/" + q); }
+else { document.getElementById("m").textContent = "No authorization code in this page."; }
+</script></body></html>
